@@ -1,0 +1,65 @@
+<header id="home"><div class="wrap bar"><a class="brand" href="{{root}}"><img width="40" height="40" src="/assets/img/icon-text-shortcuts.svg" alt=""><span>BRNV<small>Text Shortcuts</small></span></a><nav id="nav"><a href="#why">{{benefits}}</a><a href="#pricing">{{pricing}}</a><a href="#compare">{{compare}}</a><a href="#platforms">{{platforms}}</a><a href="#demo">{{demo}}</a><a href="#faq">{{faq}}</a></nav>
+ {{languages}}
+ <a class="btn red" href="https://chromewebstore.google.com/detail/brnv-text-shortcuts/gknleebgchfajpjiijjmbbikfpdabmon" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4.3"/><path d="M12 7.7h9M8.3 14.2 3.8 6.4m12 7.6-4.6 8"/></svg>{{chrome}}</a><button aria-controls="nav" aria-expanded="false" id="menu" aria-label="{{menu}}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></svg></button></div></header>
+ <main><section class="wrap hero"><div><h1>{{headline}}<br>{{replyTitle}}</h1>
+ <p>{{intro}}</p>
+ <a class="deal" href="#pricing">{{freeCount}} <span>·</span> Pro <b id="heroPrice"></b> ↓</a>
+ <div class="actions"><a class="btn red" href="https://chromewebstore.google.com/detail/brnv-text-shortcuts/gknleebgchfajpjiijjmbbikfpdabmon" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4.3"/><path d="M12 7.7h9M8.3 14.2 3.8 6.4m12 7.6-4.6 8"/></svg>{{chrome}}</a><a class="btn" href="#pricing">{{plans}}<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div><small class="availability">{{status}} · {{os}}</small></div>
+ <div class="mail panel"><div class="mailhead"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg><b>{{subject}}</b><small>{{draft}}</small></div>
+ <div class="to">{{to}} <span>maya.lin@example.org</span></div>
+ <div class="body"><div class="tag"><code>;reply</code> ↓ <small>{{expanded}}</small></div>
+ <div class="reply"><span id="output">{{reply}}</span><i></i></div>
+ <div class="status"><small>● &nbsp;{{example}}</small><button id="before"></button></div></div></div></section>
+ <section class="why" id="why"><div class="wrap"><h2>{{switch}}</h2><div class="benefits"><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 12C3 0-3 17 6 17c5 0 7-10 12-10 9 0 3 17-6 5Z"/></svg><div><h3>{{unlimited}}</h3><p>{{unlimitedText}}</p></div></div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 13v7h16v-7M12 3v12m-5-5 5 5 5-5"/></svg><div><h3>{{transfer}}</h3><p>{{transferText}}</p></div></div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 3 6v5q1 7 9 11 8-4 9-11V6Z"/><path d="m8 11 3 3 5-5"/></svg><div><h3>{{offline}}</h3><p>{{offlineText}}</p></div></div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 6q0-2 2-2h5l3 3h8q2 0 2 2v9q0 2-2 2H4q-2 0-2-2z"/></svg><div><h3>{{control}}</h3><p>{{controlText}}</p></div></div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21l5-1L21 7l-4-4L4 16zM14 6l4 4"/></svg><div><h3>{{personalize}}</h3><p>{{personalText}}</p></div></div><div><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21q0-8 8-8t8 8"/></svg><div><h3>{{team}}</h3><p>{{teamText}}</p></div></div></div></div></section>
+ <section id="pricing" class="paper"><div class="wrap">
+ <div class="top"><h2>{{plans}}</h2><div class="controls"><div><button id="monthly">{{monthly}}</button><button id="yearly">{{yearly}}</button></div><div><button data-unit="USD">USD</button><button data-unit="EUR">EUR</button><button data-unit="UAH">UAH</button></div></div></div>
+ <div class="plans"><article class="plan p0"><h3>Free</h3>
+ <div class="price"><strong id="Free"></strong><small id="suffix0"></small></div>
+ <ul><li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg>{{quota}}</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg>{{unlimitedUse}}</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg>{{drive}}</li></ul>
+ <a class="btn" href="#compare">{{compareApps}} ↓</a></article><article class="plan p1"><h3>Pro</h3>
+ <div class="price"><strong id="Pro"></strong><small id="suffix1"></small></div>
+ <ul><li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg>{{noLimits}}</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg>{{rich}}</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg>{{aliases}}</li></ul>
+ <a class="btn" href="#compare">{{compareApps}} ↓</a></article><article class="plan p2"><h3>Business</h3>
+ <div class="price"><strong id="Business"></strong><small id="suffix2"></small></div>
+ <ul><li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg>{{proFeatures}}</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg>{{shared}}</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg>{{invites}}</li></ul>
+<div class="calc"><label for="seats">{{seats}}</label><button id="minus" aria-label="{{minus}}">−</button><input id="seats" type="number" min="5" value="5"><button id="plus" aria-label="{{plus}}">+</button></div><b id="total" aria-live="polite"></b>
+ <a class="btn" href="#compare">{{compareApps}} ↓</a></article></div>
+ <details><summary>{{discount}}</summary><p>{{bands}} <span id="tiers"></span>.</p></details>
+ <p id="trial">{{preview}} <a href="#download">{{availability}} ↓</a></p></div></section>
+<section id="compare" class="wrap pads">
+ <h2>{{compareTitle}}</h2>
+ <p>{{compareNote}}</p>
+ <table aria-label="{{compareTitle}}">
+ <thead><tr><th scope="col">{{product}}</th><th scope="col">{{freePlan}}</th><th scope="col">{{monthly}}</th><th scope="col">{{yearly}}</th><th scope="col">{{highlights}}</th></tr></thead>
+ <tbody><tr><th scope="row"><a href="#pricing">BRNV Text Shortcuts ↑</a>
+   <small>{{estimate}}</small></th>
+   <td><span>{{freePlan}}</span>{{quota}}</td><td><span>{{monthly}}</span>{{proMonthly}}</td><td><span>{{yearly}}</span>{{proYearly}}</td><td><span>{{highlights}}</span>{{summary}}</td></tr><tr><th scope="row"><a href="https://textexpander.com/pricing">TextExpander ↗</a>
+   <small>Free / Pro</small></th>
+   <td><span>{{freePlan}}</span>{{active}}</td><td><span>{{monthly}}</span>$6.00</td><td><span>{{yearly}}</span>$60.00</td><td><span>{{highlights}}</span>{{swaps}}</td></tr><tr><th scope="row"><a href="https://blaze.today/plans/">Text Blaze ↗</a>
+   <small>Free / Pro</small></th>
+   <td><span>{{freePlan}}</span>{{limited}}</td><td><span>{{monthly}}</span>$3.49</td><td><span>{{yearly}}</span>$35.88</td><td><span>{{highlights}}</span>{{forms}}</td></tr><tr><th scope="row"><a href="https://espanso.org/">Espanso ↗</a>
+   <small>{{open}}</small></th>
+   <td><span>{{freePlan}}</span>{{unknown}}</td><td><span>{{monthly}}</span>$0</td><td><span>{{yearly}}</span>$0</td><td><span>{{highlights}}</span>{{espanso}}</td></tr><tr><th scope="row"><a href="https://beeftext.org/">Beeftext ↗</a>
+   <small>{{open}}</small></th>
+   <td><span>{{freePlan}}</span>{{unknown}}</td><td><span>{{monthly}}</span>$0</td><td><span>{{yearly}}</span>$0</td><td><span>{{highlights}}</span>{{beef}}</td></tr></tbody></table>
+ <small>{{checked}}
+ <a href="https://dashboard.blaze.today/upgrade_pro">{{annual}} ↗</a></small>
+ </section>
+<section class="wrap pads" id="platforms"><h2>{{where}}</h2><div class="pair">
+ <article class="panel"><div class="mock"><small><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4.3"/><path d="M12 7.7h9M8.3 14.2 3.8 6.4m12 7.6-4.6 8"/></svg> Chrome</small><p>{{send}}</p><code>;follow</code></div>
+ <h3>{{browser}}</h3><p>{{browserText}}</p><a class="btn" href="https://chromewebstore.google.com/detail/brnv-text-shortcuts/gknleebgchfajpjiijjmbbikfpdabmon" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4.3"/><path d="M12 7.7h9M8.3 14.2 3.8 6.4m12 7.6-4.6 8"/></svg>{{chrome}}</a></article>
+ <article class="panel"><div class="mock"><small><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 5l8-1v7H2zm10-1.3L22 2v9H12zM2 13h8v7l-8-1zm10 0h10v9l-10-1.7z"/></svg> Text Shortcuts</small><p><code>;reply</code> {{update}}</p><code>;refund</code> {{refund}}</div>
+ <h3>{{desktop}}</h3><p>{{search}}</p><a class="btn" href="#pricing">{{plans}}</a></article></div></section>
+ <section class="why"><div class="wrap pair feature"><div><code>Pro</code><h2>{{template}}</h2><p>{{templateText}}</p></div>
+ <div class="panel sample"><div class="tag"><b>B</b> <em>I</em> <u>U</u> <small>{{sample}}</small></div><p><code>Maya</code> <code>$45</code> <code>{{approved}}</code></p>{{refundStart}} <strong>$45</strong> {{refundEnd}}</div>
+ <div><code>Business</code><h2>{{folder}}</h2><p>{{invite}}</p><a href="#pricing">{{calculate}} ↑</a></div>
+ <div class="panel sample"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 6q0-2 2-2h5l3 3h8q2 0 2 2v9q0 2-2 2H4q-2 0-2-2z"/></svg> {{care}}<div class="person">Alex <code>{{edit}}</code></div><div class="person">Maya <code>{{use}}</code></div></div></div></section>
+ <section id="demo" class="paper"><div class="wrap"><h2>{{tryTitle}}</h2><p>{{tryText}}</p>
+ <div class="demo"><div class="controls"><div><button data-index="0">{{support}}</button><button data-index="1">{{sales}}</button><button data-index="2">{{signature}}</button></div></div>
+ <textarea id="editor" aria-label="{{demo}}" spellcheck="false"></textarea><div class="actions"><button id="run">{{try}}</button><button id="reset">{{reset}}</button><button id="copy">{{copy}}</button></div><small role="status" id="feedback"></small>
+ <details><summary>{{how}}</summary><p>{{first}} <code id="trigger"></code>{{last}}</p></details></div></div></section>
+ <section id="faq" class="wrap pads"><h2>{{questions}}</h2>
+ <details><summary>{{move}}</summary><p>{{moveText}}</p></details><details><summary>{{data}}</summary><p>{{dataText}}</p></details><details><summary>{{works}}</summary><p>{{worksText}}</p></details><details><summary>{{finish}}</summary><p>{{finishText}}</p></details></section>
+ <section id="download" class="why"><div class="wrap"><h2>{{download}}</h2>
+ <p>{{pending}}</p><a class="btn" href="https://chromewebstore.google.com/detail/brnv-text-shortcuts/gknleebgchfajpjiijjmbbikfpdabmon" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4.3"/><path d="M12 7.7h9M8.3 14.2 3.8 6.4m12 7.6-4.6 8"/></svg>{{chrome}}</a></div></section>{{guides}}</main>
+ <footer class="wrap"><a class="brand" href="{{root}}"><img width="40" height="40" src="/assets/img/icon-text-shortcuts.svg" alt=""><span>BRNV<small>Text Shortcuts</small></span></a><a href="https://brnvapps.com/">BRNV Apps</a><a href="https://brnvapps.com/privacy.html">{{privacy}}</a><a href="#pricing">{{pricing}}</a><a href="#platforms">Chrome</a><a href="#compare">{{compare}}</a><a href="#faq">{{faq}}</a><a href="#home">↑ {{top}}</a></footer>

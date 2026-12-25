@@ -1,0 +1,173 @@
+{
+  "USD": {
+    "currency": "USD",
+    "Free": {
+      "limits": {
+        "activeShortcuts": 40,
+        "folders": 5,
+        "expansions": null,
+        "advanced": false
+      },
+      "monthly": 0,
+      "yearly": 0
+    },
+    "Pro": {
+      "limits": {
+        "activeShortcuts": null,
+        "folders": null,
+        "expansions": null,
+        "advanced": true
+      },
+      "monthly": 399,
+      "yearly": 3499,
+      "trialDays": 14
+    },
+    "Business": {
+      "limits": {
+        "activeShortcuts": null,
+        "folders": null,
+        "expansions": null,
+        "advanced": true
+      },
+      "minimumSeats": 5,
+      "trialDays": 30,
+      "trialSeats": 5,
+      "tiers": [
+        {
+          "from": 1,
+          "monthly": 549,
+          "yearly": 4999
+        },
+        {
+          "from": 20,
+          "monthly": 499,
+          "yearly": 4499
+        },
+        {
+          "from": 50,
+          "monthly": 449,
+          "yearly": 3999
+        },
+        {
+          "from": 100,
+          "monthly": 399,
+          "yearly": 3499
+        }
+      ]
+    }
+  },
+  "EUR": {
+    "currency": "EUR",
+    "Free": {
+      "limits": {
+        "activeShortcuts": 40,
+        "folders": 5,
+        "expansions": null,
+        "advanced": false
+      },
+      "monthly": 0,
+      "yearly": 0
+    },
+    "Pro": {
+      "limits": {
+        "activeShortcuts": null,
+        "folders": null,
+        "expansions": null,
+        "advanced": true
+      },
+      "monthly": 399,
+      "yearly": 3499,
+      "trialDays": 14
+    },
+    "Business": {
+      "limits": {
+        "activeShortcuts": null,
+        "folders": null,
+        "expansions": null,
+        "advanced": true
+      },
+      "minimumSeats": 5,
+      "trialDays": 30,
+      "trialSeats": 5,
+      "tiers": [
+        {
+          "from": 1,
+          "monthly": 549,
+          "yearly": 4999
+        },
+        {
+          "from": 20,
+          "monthly": 499,
+          "yearly": 4499
+        },
+        {
+          "from": 50,
+          "monthly": 449,
+          "yearly": 3999
+        },
+        {
+          "from": 100,
+          "monthly": 399,
+          "yearly": 3499
+        }
+      ]
+    }
+  },
+  "UAH": {
+    "currency": "UAH",
+    "Free": {
+      "limits": {
+        "activeShortcuts": 40,
+        "folders": 5,
+        "expansions": null,
+        "advanced": false
+      },
+      "monthly": 0,
+      "yearly": 0
+    },
+    "Pro": {
+      "limits": {
+        "activeShortcuts": null,
+        "folders": null,
+        "expansions": null,
+        "advanced": true
+      },
+      "monthly": 18000,
+      "yearly": 150000,
+      "trialDays": 14
+    },
+    "Business": {
+      "limits": {
+        "activeShortcuts": null,
+        "folders": null,
+        "expansions": null,
+        "advanced": true
+      },
+      "minimumSeats": 5,
+      "trialDays": 30,
+      "trialSeats": 5,
+      "tiers": [
+        {
+          "from": 1,
+          "monthly": 25000,
+          "yearly": 229900
+        },
+        {
+          "from": 20,
+          "monthly": 22500,
+          "yearly": 207000
+        },
+        {
+          "from": 50,
+          "monthly": 20500,
+          "yearly": 184000
+        },
+        {
+          "from": 100,
+          "monthly": 18000,
+          "yearly": 150000
+        }
+      ]
+    }
+  }
+}
