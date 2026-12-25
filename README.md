@@ -25,4 +25,4 @@ CHROME_BIN can point to an existing Chromium executable.
 
 ## Deployment
 
-Publishing is intentionally separate. Set SITE_BASE to the destination origin (HTTPS, no subdirectory) before building and testing. Serve dist at the root of that origin. The default origin is localhost. Coordinate redirects from existing product URLs before moving traffic. No DNS records or deployment credentials are managed here.
+Push to main or run Publish Text Shortcuts in GitHub Actions. The workflow sets SITE_BASE to https://shortcuts.brnvapps.com, checks all 63 pages and deploys only dist to GitHub Pages. The custom domain is configured in Pages settings. DNS uses a DNS-only CNAME from shortcuts to brnvapps.github.io. The apex site is managed separately.

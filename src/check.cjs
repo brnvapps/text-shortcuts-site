@@ -1,4 +1,3 @@
-const {chromium}=require("playwright")
 const fs=require("node:fs"),path=require("node:path"),assert=require("node:assert/strict")
 const root=path.resolve(__dirname,"../dist")
 const base=new URL(process.env.SITE_BASE||'http://localhost:8080').origin
@@ -30,6 +29,8 @@ for(const url of pages){
 assert.equal(titles.size,63)
 assert.equal(descriptions.size,63)
 console.log("63 pages and metadata OK")
+if(process.argv.includes('--static')) process.exit(0)
+const {chromium}=require('playwright')
 ;(async()=>{
  const b=await chromium.launch({executablePath:process.env.CHROME_BIN})
  try{
